@@ -11,7 +11,7 @@ Opdrachtgever: Paul Disco
 
 ### Design
 
-Zie hvana.nl
+Zie [hvana.nl](https://hvana.nl/)
 
 ### Content 
 [Wordpress API](https://hvana.nl/wp-json)
