@@ -1,27 +1,27 @@
-Week 1
+## Week 1
 
-Mohamed:
+### Mohamed:
 
-Heba:
+### Heba:
 Review checken, mo.
 
-Angel:
+### Angel:
 
-Week 2
+## Week 2
 
-Mohamed:
+### Mohamed:
  
-Heba:
+### Heba:
 
-Angel: 
+### Angel: 
 
 
-Week 3
+## Week 3
 
-Mohamed:
+### Mohamed:
  
-Heba:
+### Heba:
 
-Angel:
+### Angel:
 
 
