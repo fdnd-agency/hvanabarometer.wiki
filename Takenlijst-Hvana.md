@@ -4,9 +4,10 @@
 - [ ] HVA-Meter dynamisch maken.
 ### Heba:
 - [ ] Review checken, mo.
+- [ ] Header responsive maken
 
 ### Angel:
-- [ ] Header responsive maken
+
 ## Week 2
 
 ### Mohamed:
