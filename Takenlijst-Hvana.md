@@ -6,10 +6,11 @@
 - [ ] Review checken, mo.
 
 ### Angel:
-
+- [ ] Header responsive maken
 ## Week 2
 
 ### Mohamed:
+- [ ] HVA-Meter dynamisch maken.
  
 ### Heba:
 
