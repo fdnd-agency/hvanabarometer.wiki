@@ -1,7 +1,7 @@
 ## Week 1
 
 ### Mohamed:
-
+- [ ] HVA-Meter dynamisch maken.
 ### Heba:
 - [ ] Review checken, mo.
 
@@ -10,7 +10,7 @@
 ## Week 2
 
 ### Mohamed:
-- [ ] HVA-Meter dynamisch maken.
+
  
 ### Heba:
 
