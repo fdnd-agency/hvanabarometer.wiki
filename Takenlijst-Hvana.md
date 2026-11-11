@@ -2,7 +2,8 @@
 
 ### Mohamed:
 - [X] HVA-Meter dynamisch maken.
--[ ] Epics invullen
+- [ ] Epics invullen
+- [ ] comments die nietserieus zijn weghalen
 
 ### Heba:
 - [X] Review checken, mo.
@@ -14,6 +15,7 @@
 ### Angel:
 - [ ] Feedback verwerken sprint review
 - [ ] User stories invullen
+- [ ] Datamodel maken
 
 ## Week 2
 
