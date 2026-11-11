@@ -7,6 +7,7 @@
 - [ ] Header responsive maken
 
 ### Angel:
+- [ ] Feedback verwerken sprint review
 
 ## Week 2
 
