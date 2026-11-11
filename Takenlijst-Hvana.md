@@ -2,12 +2,18 @@
 
 ### Mohamed:
 - [X] HVA-Meter dynamisch maken.
+-[ ] Epics invullen
+
 ### Heba:
-- [ ] Review checken, mo.
+- [X] Review checken, mo.
 - [ ] Header responsive maken
+- [ ] User stories invullen
+- [ ] Consistente lettertype
+
 
 ### Angel:
 - [ ] Feedback verwerken sprint review
+- [ ] User stories invullen
 
 ## Week 2
 
