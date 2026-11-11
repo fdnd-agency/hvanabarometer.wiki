@@ -3,16 +3,18 @@
 ### Mohamed:
 - [X] HVA-Meter dynamisch maken.
 - [ ] Epics invullen
-- [ ] comments die nietserieus zijn weghalen
+- [ ] comments die niet serieus zijn weghalen
 - [ ] Design Form maker
+- [ ] Feedback PR verwerken (HVA-Meter dynamisch maken)
 
 
 ### Heba:
 - [X] Review checken, mo.
-- [ ] Header responsive maken
+- [x] Header responsive maken
 - [ ] User stories invullen
 - [ ] Consistente lettertype
 - [ ] Design dashboard maken
+- [ ] Feedback PR verwerken (Header responsive maken)
 
 
 ### Angel:
