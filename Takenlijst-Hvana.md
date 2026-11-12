@@ -14,7 +14,7 @@
 - [ ] User stories invullen
 - [ ] Consistente lettertype
 - [ ] Design dashboard maken
-- [ ] Feedback PR verwerken (Header responsive maken)
+- [x] Feedback PR verwerken (Header responsive maken)
 
 
 ### Angel:
