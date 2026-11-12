@@ -2,7 +2,7 @@
 
 ### Mohamed:
 - [X] HVA-Meter dynamisch maken.
-- [ ] Epics invullen
+- [X] Epics invullen
 - [ ] comments die niet serieus zijn weghalen
 - [X] Design Form maker
 - [X] Feedback PR verwerken (HVA-Meter dynamisch maken)
