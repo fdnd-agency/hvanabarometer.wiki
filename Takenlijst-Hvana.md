@@ -13,7 +13,7 @@
 - [x] Header responsive maken
 - [ ] User stories invullen
 - [ ] Consistente lettertype
-- [ ] Design dashboard maken
+- [x] Design dashboard maken
 - [x] Feedback PR verwerken (Header responsive maken)
 
 
