@@ -18,7 +18,7 @@
 
 
 ### Angel:
-- [ ] Feedback verwerken sprint review
+- [x] Feedback verwerken sprint review
 - [ ] User stories invullen
 - [ ] Datamodel maken
 
