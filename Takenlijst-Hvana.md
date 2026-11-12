@@ -4,8 +4,8 @@
 - [X] HVA-Meter dynamisch maken.
 - [ ] Epics invullen
 - [ ] comments die niet serieus zijn weghalen
-- [ ] Design Form maker
-- [ ] Feedback PR verwerken (HVA-Meter dynamisch maken)
+- [X] Design Form maker
+- [X] Feedback PR verwerken (HVA-Meter dynamisch maken)
 
 
 ### Heba:
