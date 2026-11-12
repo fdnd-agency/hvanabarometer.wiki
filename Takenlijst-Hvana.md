@@ -11,7 +11,7 @@
 ### Heba:
 - [X] Review checken, mo.
 - [x] Header responsive maken
-- [ ] User stories invullen
+- [x] User stories invullen
 - [ ] Consistente lettertype
 - [x] Design dashboard maken
 - [x] Feedback PR verwerken (Header responsive maken)
