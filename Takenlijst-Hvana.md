@@ -3,7 +3,7 @@
 ### Mohamed:
 - [X] HVA-Meter dynamisch maken.
 - [X] Epics invullen
-- [ ] comments die niet serieus zijn weghalen
+- [X] comments die niet serieus zijn weghalen
 - [X] Design Form maker
 - [X] Feedback PR verwerken (HVA-Meter dynamisch maken)
 
@@ -27,6 +27,12 @@
 ## Week 2
 
 ### Mohamed:
+- [X] Form template designen
+- [X] Redactie dashboard design
+- [X] URL Design
+- [X] Form template bouwen
+- [X] Redactie branch aangemaakt met routes
+
 
  
 ### Heba:
