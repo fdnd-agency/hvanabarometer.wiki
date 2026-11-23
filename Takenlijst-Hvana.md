@@ -51,6 +51,9 @@
 ### Heba:
 - [ ] Redactie peilingen 
 - [ ] PR reviewen
+- [ ] Redactie peilingen 
+- [ ] Consistente lettertype toevoegen
+
 
 ### Angel:
 
