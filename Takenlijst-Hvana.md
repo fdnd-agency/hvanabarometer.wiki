@@ -36,6 +36,7 @@
 
  
 ### Heba:
+- [] Pr feedback verwerken
 
 ### Angel: 
 
@@ -49,6 +50,7 @@
  
 ### Heba:
 - [] Redactie peilingen 
+- [] PR reviewen
 
 ### Angel:
 
