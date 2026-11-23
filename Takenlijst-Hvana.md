@@ -36,7 +36,7 @@
 
  
 ### Heba:
-- [] Pr feedback verwerken
+- [ ] Pr feedback verwerken
 
 ### Angel: 
 
@@ -44,13 +44,13 @@
 ## Week 3
 
 ### Mohamed:
-- [] Redactie header maken
-- [] Redactie hero maken
+- [ ] Redactie header maken
+- [ ] Redactie hero maken
 
  
 ### Heba:
-- [] Redactie peilingen 
-- [] PR reviewen
+- [ ] Redactie peilingen 
+- [ ] PR reviewen
 
 ### Angel:
 
