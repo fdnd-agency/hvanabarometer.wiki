@@ -19,8 +19,8 @@
 
 ### Angel:
 - [x] Feedback verwerken sprint review (stemmen beperken naar 1x per dag)
-- [ ] User stories invullen
-- [ ] Datamodel maken
+- [x] User stories invullen
+- [x] Datamodel maken
 - [x] Design form maken
 
 
