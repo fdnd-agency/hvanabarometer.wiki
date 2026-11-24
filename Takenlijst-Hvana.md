@@ -39,6 +39,8 @@
 - [ ] Pr feedback verwerken
 
 ### Angel: 
+- [ ] Pr feedback verwerken
+- [ ] Template fixen
 
 
 ## Week 3
@@ -55,5 +57,7 @@
 
 
 ### Angel:
+- [ ] Pr feedback verwerken
+- [ ] Template fixen
 
 
