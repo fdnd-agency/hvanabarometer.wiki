@@ -59,5 +59,6 @@
 ### Angel:
 - [ ] Pr feedback verwerken
 - [ ] Template fixen
+- [ ] krijn vragen data
 
 
