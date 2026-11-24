@@ -39,9 +39,7 @@
 - [x] Pr feedback verwerken
 
 ### Angel: 
-- [ ] Pr feedback verwerken
-- [ ] Template fixen
-
+- [x] Pr feedback verwerken
 
 ## Week 3
 
@@ -57,8 +55,9 @@
 
 
 ### Angel:
-- [ ] Pr feedback verwerken
+- [x] Pr feedback verwerken
+- [x] Datamodel uitbreiden
 - [ ] Template fixen
-- [ ] krijn vragen data
+- [x] krijn vragen nieuw tabellen database
 
 
