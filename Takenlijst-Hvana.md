@@ -36,7 +36,7 @@
 
  
 ### Heba:
-- [ ] Pr feedback verwerken
+- [x] Pr feedback verwerken
 
 ### Angel: 
 - [ ] Pr feedback verwerken
@@ -51,8 +51,8 @@
 
  
 ### Heba:
-- [ ] Redactie peilingen 
-- [ ] PR reviewen
+- [x] Redactie peilingen 
+- [x] PR reviewen
 - [ ] Consistente lettertype toevoegen
 
 
