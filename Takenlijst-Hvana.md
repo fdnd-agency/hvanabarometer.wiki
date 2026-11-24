@@ -58,6 +58,7 @@
 - [x] Pr feedback verwerken
 - [x] Datamodel uitbreiden
 - [ ] Template fixen
+- [ ] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
 - [x] krijn vragen nieuw tabellen database
 
 
