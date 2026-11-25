@@ -59,6 +59,7 @@
 - [x] Datamodel uitbreiden
 - [ ] Template fixen
 - [ ] component js maken
+- [ ] Readme invullen
 - [ ] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
 - [x] krijn vragen nieuw tabellen database
 
