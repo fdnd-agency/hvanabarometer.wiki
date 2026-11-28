@@ -51,8 +51,11 @@
 ### Heba:
 - [x] Redactie peilingen 
 - [x] PR reviewen
-- [ ] Consistente lettertype toevoegen
-
+- [x] Project board checken
+- [x] styling veranderen van redactie peilingen
+- [x] styleguide uitbreiden
+- [x] Testen (RAPPE)
+- [ ] Consistente lettertype toevoegen (deels in de styleguide toevoeged)
 
 ### Angel:
 - [x] Pr feedback verwerken
