@@ -58,12 +58,11 @@
 - [ ] Consistente lettertype toevoegen (deels in de styleguide toevoeged)
 
 ### Angel:
-- [x] Pr feedback verwerken
 - [x] Datamodel uitbreiden
 - [ ] Template fixen
 - [ ] component js maken
-- [ ] Readme invullen
-- [ ] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
+- [x] Readme invullen
+- [x] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
 - [x] krijn vragen nieuw tabellen database
 
 
