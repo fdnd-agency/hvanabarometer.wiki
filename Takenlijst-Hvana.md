@@ -65,4 +65,14 @@
 - [x] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
 - [x] krijn vragen nieuw tabellen database
 
+## Af voor sprint review 17-12-26
+### Mohamed:
+
+### Heba:
+- [ ] peiling verwijderen vanuit het dashboard
+- [ ] Design aanpassen
+
+### Angel:
+
+
 
