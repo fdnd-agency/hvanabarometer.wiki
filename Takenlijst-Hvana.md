@@ -67,7 +67,9 @@
 
 ## Af voor sprint review 17-12-26
 ### Mohamed:
-
+- [ ] Feedback krijn verwerken
+- [ ] Database post koppelen aan template Angel
+- [ ] Get toevoegen redactie dashboard
 ### Heba:
 - [ ] peiling verwijderen vanuit het dashboard
 - [ ] Design aanpassen
