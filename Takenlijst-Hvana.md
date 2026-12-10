@@ -69,6 +69,11 @@
 # Sprint 17
 ## Week 1
 
+### Mohamed:
+- [ ] Feedback verwerken Dorien
+- [ ] Spike Brutalistic Caroussel
+
+
 ## Week 2
 
 ### Heba:
