@@ -1,3 +1,4 @@
+# Sprint 16
 ## Week 1
 
 ### Mohamed:
@@ -65,16 +66,23 @@
 - [x] Presentatie opdrachtgever voorbereiden (vragen noteren, taken verdeling etc)
 - [x] krijn vragen nieuw tabellen database
 
-## Af voor sprint review 17-12-26
-### Mohamed:
-- [ ] Feedback krijn verwerken
-- [ ] Database post koppelen aan template Angel
-- [ ] Get toevoegen redactie dashboard
+# Sprint 17
+## Week 1
+
+## Week 2
+
 ### Heba:
 - [ ] peiling verwijderen vanuit het dashboard
 - [ ] Design aanpassen
 
 ### Angel:
 
+### Mohamed:
+- [ ] Feedback krijn verwerken
+- [ ] Database post koppelen aan template Angel
+- [ ] Get toevoegen redactie dashboard
+
+
+Week 3
 
 
