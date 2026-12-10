@@ -44,8 +44,8 @@
 ## Week 3
 
 ### Mohamed:
-- [ ] Redactie header maken
-- [ ] Redactie hero maken
+- [X] Redactie header maken
+- [X] Redactie hero maken
 
  
 ### Heba:
